@@ -1,0 +1,37 @@
+:root {
+  color-scheme: light;
+  --bg-color: #f6f4ef;
+  --bg-accent: #fbe8d3;
+  --card-bg: rgba(255, 255, 255, 0.85);
+  --card-border: rgba(0, 0, 0, 0.06);
+  --text-primary: #1a1a1a;
+  --text-secondary: #4b4b4b;
+  --accent: #d17d2f;
+  --accent-strong: #a04f0d;
+  --shadow-soft: 0 24px 48px rgba(20, 19, 13, 0.08);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  max-width: 100%;
+  overflow-x: hidden;
+  background: radial-gradient(circle at 10% 20%, var(--bg-accent) 0, transparent 55%),
+    radial-gradient(circle at 80% 0, rgba(234, 212, 181, 0.8) 0, transparent 45%),
+    var(--bg-color);
+  color: var(--text-primary);
+  font-family: var(--font-arabic), system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
